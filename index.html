@@ -1,0 +1,334 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Unnati ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #190914, #4b102c, #180a19);
+    color: white;
+    font-family: 'Georgia', serif;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.card {
+    width: 100%;
+    max-width: 480px;
+    padding: 40px 25px;
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 25px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 0 50px rgba(255,40,100,0.15);
+    animation: appear 1.5s ease;
+}
+
+@keyframes appear {
+    from {opacity:0; transform:translateY(30px);}
+    to {opacity:1; transform:translateY(0);}
+}
+
+.heart {
+    font-size: 65px;
+    animation: beat 1.2s infinite;
+    margin-bottom: 15px;
+}
+
+@keyframes beat {
+    50% {transform:scale(1.2);}
+}
+
+h1 {
+    color: #ff9fbd;
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+p {
+    color: #f6dce6;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.name {
+    color: #ff8eb5;
+    font-weight: bold;
+}
+
+button {
+    padding: 13px 28px;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 12px 5px;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.08);
+}
+
+.primary {
+    background: linear-gradient(45deg,#ff477e,#ff8fab);
+    color: white;
+    box-shadow: 0 5px 20px #ff477e55;
+}
+
+.secondary {
+    background: #ffffff15;
+    color: white;
+    border: 1px solid #ffffff55;
+}
+
+.hidden {
+    display: none;
+}
+
+.gift {
+    font-size: 85px;
+    cursor: pointer;
+    animation: beat 1.5s infinite;
+    margin: 25px;
+}
+
+.message {
+    color: #ffd1df;
+    font-style: italic;
+    margin: 20px 0;
+}
+
+.float {
+    position: fixed;
+    bottom: -30px;
+    font-size: 20px;
+    pointer-events: none;
+    animation: floatUp 7s linear forwards;
+    z-index: 0;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+.card {
+    position: relative;
+    z-index: 2;
+}
+
+#celebration {
+    font-size: 22px;
+    color: #ffb3cb;
+    line-height: 1.8;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<div class="card">
+
+<!-- INTRO -->
+<section id="intro">
+    <div class="heart">❤️</div>
+
+    <h1>Hey, Unnati!</h1>
+
+    <p>
+        There is something special I have been wanting
+        to tell you.<br>
+        Something that comes straight from my heart.
+    </p>
+
+    <br>
+    <button class="primary" onclick="openGift()">
+        Open Your Surprise 💌
+    </button>
+</section>
+
+<!-- GIFT -->
+<section id="giftSection" class="hidden">
+    <h1>A Little Surprise 🌹</h1>
+
+    <p>Something special is waiting for you...</p>
+
+    <div class="gift" onclick="openLetter()">🎁</div>
+
+    <p class="message">Tap the gift to open it ❤️</p>
+</section>
+
+<!-- LETTER -->
+<section id="letter" class="hidden">
+    <div class="heart">💗</div>
+
+    <h1>Dear Unnati,</h1>
+
+    <p>
+        I don't know how to explain this perfectly,
+        but some people make ordinary moments
+        feel extraordinary.
+        <br><br>
+
+        And somehow, you have become someone
+        special to me.
+        <br><br>
+
+        Your smile, your presence and the little
+        things about you make you different.
+        <br><br>
+
+        I don't promise to be perfect,
+        but I would love to make beautiful memories
+        with you.
+    </p>
+
+    <br>
+    <button class="primary" onclick="showProposal()">
+        One Last Question ❤️
+    </button>
+</section>
+
+<!-- PROPOSAL -->
+<section id="proposal" class="hidden">
+    <div class="heart">💍</div>
+
+    <h1>Unnati...</h1>
+
+    <p style="font-size:20px;">
+        Will you give me a chance to be
+        someone special in your life?
+    </p>
+
+    <br>
+
+    <button class="primary" onclick="sayYes()">
+        YES! ❤️
+    </button>
+
+    <button class="secondary" onclick="sayTime()">
+        I need time 🌸
+    </button>
+</section>
+
+<!-- YES -->
+<section id="yesPage" class="hidden">
+    <div class="heart">🥹❤️</div>
+
+    <h1>You Made My Day!</h1>
+
+    <p id="celebration">
+        Unnati, this moment is going to be
+        unforgettable.
+        <br><br>
+        Here's to new beginnings,
+        beautiful memories and countless smiles.
+        <br><br>
+        You are special. ❤️
+    </p>
+
+    <div style="font-size:45px;margin-top:20px;">
+        🌹 💗 🦋
+    </div>
+</section>
+
+<!-- TIME -->
+<section id="timePage" class="hidden">
+    <div class="heart">🌷</div>
+
+    <h1>That's Okay, Unnati!</h1>
+
+    <p>
+        Take all the time you need.
+        <br><br>
+        I respect your feelings and your decision.
+        No pressure, just honesty from my heart. ❤️
+    </p>
+</section>
+
+</div>
+</div>
+
+<script>
+
+function showSection(id) {
+    document.querySelectorAll('.card section').forEach(section => {
+        section.classList.add('hidden');
+    });
+
+    document.getElementById(id).classList.remove('hidden');
+}
+
+function openGift() {
+    showSection('giftSection');
+}
+
+function openLetter() {
+    showSection('letter');
+}
+
+function showProposal() {
+    showSection('proposal');
+}
+
+function sayYes() {
+    showSection('yesPage');
+    confetti();
+}
+
+function sayTime() {
+    showSection('timePage');
+}
+
+// Floating hearts
+const hearts = ['❤️','💗','💕','🌹','💖','✨'];
+
+function createHeart() {
+    const heart = document.createElement('div');
+    heart.className = 'float';
+    heart.innerHTML = hearts[Math.floor(Math.random()*hearts.length)];
+
+    heart.style.left = Math.random()*100 + 'vw';
+    heart.style.animationDuration = (5+Math.random()*5)+'s';
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 10000);
+}
+
+setInterval(createHeart, 500);
+
+// Celebration
+function confetti() {
+    for(let i=0; i<80; i++) {
+        setTimeout(createHeart, i*40);
+    }
+}
+
+</script>
+
+</body>
+</html>
